@@ -1,0 +1,20 @@
+{
+  "name": "seattle-ea-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Production WhatsApp AI assistant for Seattle EA (Meta WhatsApp Cloud API + OpenRouter + Cal.com)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
