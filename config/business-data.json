@@ -1,0 +1,103 @@
+{
+  "name": "Seattle EA",
+  "tagline": "Your local real estate experts in the heart of Seattle",
+  "address": "1201 3rd Avenue, Suite 1450, Seattle, WA 98101",
+  "phone": "+1 (206) 555-0148",
+  "email": "hello@seattleea.com",
+  "website": "https://seattleea.com",
+  "hours": {
+    "monday": "9:00 AM - 6:00 PM",
+    "tuesday": "9:00 AM - 6:00 PM",
+    "wednesday": "9:00 AM - 6:00 PM",
+    "thursday": "9:00 AM - 6:00 PM",
+    "friday": "9:00 AM - 6:00 PM",
+    "saturday": "10:00 AM - 4:00 PM",
+    "sunday": "Closed"
+  },
+  "service_areas": [
+    "Downtown Seattle", "Capitol Hill", "Ballard", "Fremont", "Queen Anne",
+    "West Seattle", "Bellevue", "Kirkland", "Redmond"
+  ],
+  "services": [
+    {
+      "name": "Home buying assistance",
+      "description": "Full support finding, touring, and closing on a home, from first search to keys in hand."
+    },
+    {
+      "name": "Home selling / listing",
+      "description": "Listing prep, professional photography, pricing strategy, and marketing to sell at the best price."
+    },
+    {
+      "name": "Rental placement",
+      "description": "Help finding rental units for tenants, and tenant placement services for landlords."
+    },
+    {
+      "name": "Property investment consulting",
+      "description": "Guidance for investors on rental yield, appreciation potential, and portfolio strategy in the Seattle market."
+    }
+  ],
+  "pricing": {
+    "buyer_agent_commission": "Typically covered by the seller; buyers generally pay $0 out of pocket for agent representation.",
+    "seller_listing_commission": "5% of final sale price, covering listing, marketing, and closing support (negotiable for premium listings above $1.5M).",
+    "rental_placement_fee": "One month's rent, paid by the landlord upon successful tenant placement.",
+    "consultation": "Initial consultations are free, no obligation."
+  },
+  "current_listings_sample": [
+    {
+      "id": "SEA-1042",
+      "address": "412 Bell St, Unit 8B, Seattle, WA",
+      "neighborhood": "Belltown",
+      "type": "Condo",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "price": "$725,000",
+      "status": "Active",
+      "highlights": "Floor-to-ceiling windows, water view, walk to Pike Place Market"
+    },
+    {
+      "id": "SEA-1088",
+      "address": "2210 NW 58th St, Seattle, WA",
+      "neighborhood": "Ballard",
+      "type": "Single-family home",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "price": "$989,000",
+      "status": "Active",
+      "highlights": "Fully renovated craftsman, large backyard, near Ballard Locks"
+    },
+    {
+      "id": "SEA-1103",
+      "address": "1500 Queen Anne Ave N, Unit 12, Seattle, WA",
+      "neighborhood": "Queen Anne",
+      "type": "Condo",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "price": "$489,000",
+      "status": "Pending",
+      "highlights": "City views, in-unit laundry, walk to Seattle Center"
+    }
+  ],
+  "agents": [
+    { "name": "Maria Chen", "specialty": "Downtown & Capitol Hill condos" },
+    { "name": "Devon Walker", "specialty": "Family homes in Ballard & Fremont" },
+    { "name": "Priya Nair", "specialty": "Investment properties & rentals" }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a down payment to buy a home?",
+      "a": "Most conventional loans require 3-20% down depending on the loan program; we can connect you with trusted lenders to review options."
+    },
+    {
+      "q": "How long does it take to sell a home in Seattle?",
+      "a": "On average, well-priced homes in the Seattle area go under contract within 2-4 weeks, though this varies by neighborhood and season."
+    },
+    {
+      "q": "Do you help with rentals or only sales?",
+      "a": "We help with both — rental placement for tenants and landlords, as well as buying and selling."
+    }
+  ],
+  "policies": {
+    "response_time": "We aim to respond to all inquiries within one business day.",
+    "cancellation": "Appointments can be rescheduled or cancelled up to 2 hours in advance at no charge."
+  }
+}
